@@ -1,1 +1,0 @@
-This is an editable page open to anyone!
